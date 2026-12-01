@@ -4,7 +4,7 @@
   "compatibility_date": "2026-10-29",
   "main": "worker/index.ts",
   "kv_namespaces": [
-    { "binding": "WIKI", "id": "35391d63428c41eca50f6328ca2a0135" }
+    { "binding": "WIKI", "id": "7e43b3d6c8e8400bbb61369010cf395f" }
   ],
   "assets": {
     "directory": "./ui-preview/dist",
