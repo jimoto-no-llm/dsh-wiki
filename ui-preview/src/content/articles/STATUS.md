@@ -18,7 +18,7 @@ slug: "STATUS"
 | 公開サイト | https://dsh.sahen.site ・稼働中（静的11ページ＋匿名編集 /w/ 13ページ） |
 | リポジトリ | https://github.com/jimoto-no-llm/dsh-wiki （public・main 1本） |
 | CI | ci.yml（ビルド検証）と deploy.yml（Cloudflare デプロイ）が緑 |
-| ローカル | /home/sahen/Projects/windows-migration/dsh-wiki ・未コミット変更なし（本ファイル追加を除く） |
+| ローカル | /path/to/dsh-wiki ・未コミット変更なし（本ファイル追加を除く） |
 
 ## やったこと（作成〜公開まで）
 
