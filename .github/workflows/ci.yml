@@ -15,12 +15,23 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
-      - run: npm run build
+          cache-dependency-path: |
+            package-lock.json
+            ui-preview/package-lock.json
+      - name: Install VitePress dependencies
+        run: npm ci
+      - name: Build VitePress docs
+        run: npm run build
+      - name: Install Astro dependencies
+        working-directory: ui-preview
+        run: npm ci
+      - name: Build Astro site
+        working-directory: ui-preview
+        run: npm run build
